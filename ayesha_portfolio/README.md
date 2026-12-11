@@ -1,31 +1,32 @@
-# Ayesha Khan — Portfolio Website
+# Ayesha Khan — Frontend Developer Portfolio
 
-A responsive portfolio starter built with HTML, CSS and vanilla JavaScript.
+A personal, responsive portfolio made with HTML, CSS, and beginner-friendly vanilla JavaScript.
 
 ## Run locally
-1. Extract this ZIP.
-2. Open the `ayesha_portfolio` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. Test theme switching, project filters, project detail modals, mobile navigation, social links and email copy.
+1. Open this repository in VS Code.
+2. Open `index.html` with Live Server, or open it directly in a browser.
+3. Check the navigation, theme switch, project filters, project detail popups, email copy button, and resume link.
 
-## Included
-- Light and dark themes (saved in browser localStorage)
-- Responsive layout and animated reveal effects
-- Project category filters and clickable project detail modals
-- LinkedIn and GitHub links
-- Email contact link and copy-email button
-- Resume-based project/experience information
+## What's included
+- Original black and maroon visual theme with responsive layout
+- Personal portrait and resume
+- About, skills, projects, experience, achievements, and contact sections
+- Light/dark theme toggle
+- Mobile navigation menu
+- Project category filters and details popup
+- Verified public repository links for Calculator and Image Gallery
+- Student Management System repository link (README/setup stage; implementation source is not uploaded there yet)
+- Email contact and copy-email interaction
 
-## Before publishing
-- Verify all project details and add your own screenshots.
-- Add real GitHub repository/live demo links to the projects when available.
-- The portfolio resume PDF has been updated to the 5th-semester version and includes the GitHub profile link. Review contact details before publishing.
-- Consider whether you want your email publicly visible; this site does not display your phone number.
-- Replace any details that have changed.
-- Publish with GitHub Pages, Netlify, or another static hosting provider.
+## Project links
+- Calculator: https://github.com/auk205/Calculator
+- Image Gallery: https://github.com/auk205/Image-Gallery
+- Student Management System: https://github.com/auk205/student-management-system
 
+Some coursework projects do not yet have a public repository link. The portfolio does not invent links for them.
 
-Updated: red/black theme, supplied portrait, phone contact, animated headline, and illustrative project code snippets. Code snippets are examples, not verified original project source.
-
-
-Final hero update: reference-inspired bold intro, large transparent portrait cutout, and a downloadable updated Resume PDF.
+## Before submission
+- Review all project descriptions and personal details.
+- Confirm the resume PDF is current.
+- Test the page at desktop and mobile widths.
+- Be ready to explain the HTML sections, CSS layout/theme, and the simple JavaScript interactions during your presentation.
